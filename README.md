@@ -1,5 +1,13 @@
 # Hyperledger Caliper
 
+:warning: :warning: :warning:
+
+**Hyperledger Caliper has reached end of life. Unfortunately this means that no new releases, no fixes including security fixes will be made available. It also means that unfortunately no commumity PRs will be reviewed.**
+
+**We would like to thank Hyperledger for the opportunity in providing a load generator and benchmarking tool for the various blockchain platforms as well as the community for all the assistance in bringing new capabilities, discovering issues and generally making this an enjoyable project to maintain.**
+
+:warning: :warning: :warning:
+
 [![CI](https://github.com/hyperledger-caliper/caliper/actions/workflows/main.yml/badge.svg)](https://github.com/hyperledger-caliper/caliper/actions/workflows/main.yml) <!-- The repo has been deactivated on the site [![codecov](https://codecov.io/gh/hyperledger/caliper/branch/main/graph/badge.svg?token=rVFhTNrZBJ)](https://codecov.io/gh/hyperledger/caliper) -->
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/2381/badge)](https://bestpractices.coreinfrastructure.org/projects/2381)
 [![license](https://img.shields.io/badge/license-Apache%202.0-blue)](https://github.com/hyperledger-caliper/caliper/blob/main/LICENSE)
